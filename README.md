@@ -1,4 +1,4 @@
-# NexPath — An AI-Inspired Career Path Prediction System (v3.0)
+# NexPath — An AI-Inspired Career Path Prediction System (v3.0) 
 
 **NexPath** is a modern, database-first Career Path Prediction & Skill Gap Analytics platform built on a **12-table Third Normal Form (3NF) Microsoft SQL Server 2022** architecture and a **TypeScript / Next.js + shadcn/ui** web stack *(Phase 3)*.
 
