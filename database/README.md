@@ -2,7 +2,11 @@
 
 Target DBMS: **Microsoft SQL Server 2022 (T-SQL)** using **SQL Server Management Studio (SSMS)**.
 
-## Execution Order
+## Quick Single-File Execution
+
+For one-click evaluation or grading in **SSMS 2022**, open **`NexPathDB_Complete.sql`** and press **`F5` (Execute)**. It combines `01_schema.sql`, `02_seed_data.sql` (plus the 12-table row-count check), and `03_queries.sql` (`Q01`–`Q50`) into a single safely re-runnable script with proper `GO` batch separators.
+
+## Execution Order (Modular Scripts)
 
 Run the SQL scripts in **SSMS** in the exact order below:
 

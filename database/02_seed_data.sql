@@ -32,7 +32,7 @@ INSERT INTO dbo.Students (student_code, full_name, email, password_hash, cgpa, s
 ('NUB-2024-001', 'Shihab Shahriar',      'shihab@nexpath.edu.bd',   'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.88, 7, 1, 'student', 1),
 ('NUB-2024-002', 'Sajib Saha',           'sajib@nexpath.edu.bd',    'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.92, 7, 1, 'student', 1),
 ('NUB-2024-003', 'Abrar Mueed',          'abrar@nexpath.edu.bd',    'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.79, 6, 2, 'student', 1),
-('NUB-2024-004', 'Nusrat Jahan Mim',     'nusrat@nexpath.edu.bd',   'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.95, 8, 3, 'student', 1),
+('NUB-2024-004', 'Nusrat Jahan',     'nusrat@nexpath.edu.bd',   'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.95, 8, 3, 'student', 1),
 ('NUB-2024-005', 'Tanvir Ahmed',         'tanvir@nexpath.edu.bd',   'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.45, 6, 8, 'student', 1),
 ('NUB-2024-006', 'Farhana Akter',        'farhana@nexpath.edu.bd',  'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.67, 5, 2, 'student', 1),
 ('NUB-2024-007', 'Mahmudul Hasan',       'mahmud@nexpath.edu.bd',   'ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f', 3.32, 7, 6, 'student', 1),
