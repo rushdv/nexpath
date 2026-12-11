@@ -27,6 +27,8 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local Personal Academic Submission Files
+# Local Personal Academic Submission Files & Editor Locks
+.~lock.*#
 docs/*.docx
-docs/NexPath DBMS Project Proposal.pdf
+docs/*Proposal*.pdf
+docs/*Report*.pdf
