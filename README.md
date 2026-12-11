@@ -7,7 +7,7 @@
 
 ---
 
-## Repository Structure
+## Repository Structure 
 
 ```text
 nexpath/
