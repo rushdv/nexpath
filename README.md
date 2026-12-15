@@ -20,7 +20,8 @@ nexpath/
 │   ├── er_diagram.md           # Mermaid ER Diagram & cardinality table
 │   ├── schema_diagram.dbml     # DBML source for dbdiagram.io Schema Diagram
 │   └── team_division.md        # 3-member workload split & viva guide
-└── web/                        # Phase 3 (Upcoming): Next.js + TypeScript + shadcn/ui
+├── docker-compose.yml          # Optional MS SQL Server 2022 Docker container
+└── web/                        # Phase 3: Next.js + TypeScript + shadcn/ui + mssql
 ```
 
 ---
@@ -30,6 +31,41 @@ nexpath/
 1. **Module 1 — Student & Academic Profile:** `Departments`, `Students`, `Courses`, `Student_Courses`
 2. **Module 2 — Skills & Tech Stack:** `Skills`, `Student_Skills`, `Technologies`, `Student_Technologies`
 3. **Module 3 — Careers, Predictions & Gap Roadmap:** `Career_Paths`, `Career_Skill_Requirements`, `Predictions`, `Learning_Resources`
+
+---
+
+## Quick Start (Web Application — `web/`)
+
+### Option A: Instant Demo Mode (No SQL Server setup required)
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+Open `http://localhost:3000`. When `DB_PASSWORD` is unset (or `DB_MODE=demo`), NexPath automatically runs against an in-memory mirror of all **12 seeded tables** from `database/02_seed_data.sql` with full constraint enforcement.
+
+### Option B: Live Microsoft SQL Server 2022
+
+1. Start SQL Server (or run `docker compose up -d` from the repository root).
+2. Copy `.env.example` to `web/.env.local` and set `DB_PASSWORD`, `DB_SERVER`, and `DB_MODE=auto`.
+3. Initialize `NexPathDB` (creates all 12 tables, seed rows, views, stored procedure, and trigger):
+   ```bash
+   cd web
+   npm run db:init
+   npm run dev
+   ```
+
+### Seeded Demo Credentials
+
+| Role | Email | Password | Notes |
+| :--- | :--- | :--- | :--- |
+| **Student** | `shihab@nexpath.edu.bd` | `password123` | Full-Stack profile (`NUB-2024-001`) |
+| **Student** | `sajib@nexpath.edu.bd` | `password123` | AI / ML track (`NUB-2024-002`) |
+| **Student** | `mehedi@nexpath.edu.bd` | `password123` | Active student with no predictions yet (Q26) |
+| **Student (Inactive)** | `nabil@nexpath.edu.bd` | `password123` | Soft-deleted account test (blocked with `403`) |
+| **Admin** | `kamal.admin@nexpath.edu.bd` | `admin` | Full analytics, student soft-delete, catalog CRUD |
 
 ---
 
